@@ -1,0 +1,17 @@
+# LangGraph
+langgraph
+
+# Langchain
+langchain
+
+# Langchain-core
+langchain-core
+
+# OpenAI Integration
+langchain-openai
+
+# Groq Integration
+langchain-groq
+
+# Environment Variable Management
+python-dotenv
